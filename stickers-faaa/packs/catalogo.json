@@ -1,0 +1,2699 @@
+{
+ "formato": 2,
+ "packs": [
+  {
+   "id": "saludos-animados",
+   "name": "Saludos y Buenos Días ☀️",
+   "tray": "tray.png",
+   "animated": true,
+   "emoji": "☀️",
+   "categorias": [
+    "saludos",
+    "animados"
+   ],
+   "nuevo": true,
+   "stickers": [
+    {
+     "file": "01.webp",
+     "emojis": [
+      "☀️",
+      "😊"
+     ],
+     "text": "Sol sonriente con brazos sosteniendo una taza de café humeante",
+     "sound": "01.opus",
+     "thumb": "t01.webp"
+    },
+    {
+     "file": "02.webp",
+     "emojis": [
+      "🌙",
+      "😴"
+     ],
+     "text": "Búho tierno con pijama y gorro de dormir bostezando",
+     "sound": "02.opus",
+     "thumb": "t02.webp"
+    },
+    {
+     "file": "03.webp",
+     "emojis": [
+      "👋",
+      "🐶"
+     ],
+     "text": "Perrito cachorro marrón saludando con la pata levantada, sonrisa enorme",
+     "sound": "03.opus",
+     "thumb": "t03.webp"
+    },
+    {
+     "file": "04.webp",
+     "emojis": [
+      "👋",
+      "🐱"
+     ],
+     "text": "Gatito blanco despidiéndose agitando un pañuelo rojo",
+     "sound": "04.opus",
+     "thumb": "t04.webp"
+    },
+    {
+     "file": "05.webp",
+     "emojis": [
+      "⏰",
+      "🐓"
+     ],
+     "text": "Gallo de colores cantando con un despertador rojo al lado",
+     "sound": "05.opus",
+     "thumb": "t05.webp"
+    },
+    {
+     "file": "06.webp",
+     "emojis": [
+      "💕",
+      "👵"
+     ],
+     "text": "Abuelita dulce de lentes tejiendo con lana roja y sonriendo",
+     "sound": "06.opus",
+     "thumb": "t06.webp"
+    },
+    {
+     "file": "07.webp",
+     "emojis": [
+      "😴",
+      "🛏️"
+     ],
+     "text": "Chico en la cama abrazando la almohada con un ojo abierto",
+     "sound": "07.opus",
+     "thumb": "t07.webp"
+    },
+    {
+     "file": "08.webp",
+     "emojis": [
+      "☕",
+      "😋"
+     ],
+     "text": "Taza de café gigante con cara feliz y vapor en forma de corazón",
+     "sound": "08.opus",
+     "thumb": "t08.webp"
+    }
+   ],
+   "version": "1",
+   "orden": -20,
+   "files": [
+    {
+     "name": "tray.png",
+     "size": 15797,
+     "sha256": "25706626c298bb8bd3f061d12f7de4e5482029aabceb142802655fa32afd03fe"
+    },
+    {
+     "name": "01.webp",
+     "size": 498260,
+     "sha256": "e8591879f9e3b17d71958905734f44ba6c0b0c129ee856ff0c1399a74870f97e"
+    },
+    {
+     "name": "02.webp",
+     "size": 493292,
+     "sha256": "adf081639b43ace89794681789892943d5e62e60f77f8b9cbc3f53b8a480f33c"
+    },
+    {
+     "name": "03.webp",
+     "size": 416566,
+     "sha256": "a0c6c04da8fb9fad9ee259308751b60cbf88ef7b14c0b201b8e7c38a8cf06ae2"
+    },
+    {
+     "name": "04.webp",
+     "size": 472858,
+     "sha256": "c4429be22ed29d340832209387c9c40b34ca442f7ad4d7ac1aa80a22b5c446e1"
+    },
+    {
+     "name": "05.webp",
+     "size": 499444,
+     "sha256": "786667d94e6a7813e8e5b5ac22931d47b1cc522bbb63dfcd87b0104180327816"
+    },
+    {
+     "name": "06.webp",
+     "size": 482114,
+     "sha256": "df1d5fec0c3509b09d22dd1f557709f4340af671fd23e5809a7a427c57440db5"
+    },
+    {
+     "name": "07.webp",
+     "size": 477754,
+     "sha256": "362f2272234f6433cc9ecbed9269b6ceaa5b3d7796d6c74de4fec426953c7654"
+    },
+    {
+     "name": "08.webp",
+     "size": 383536,
+     "sha256": "c4af2f81e5f8ef489abbce4a430311e414268a7befe3383896ef666cc8cdf9d6"
+    },
+    {
+     "name": "01.opus",
+     "size": 11101,
+     "sha256": "451827c473bdde11a7ca18b83e0905c819fdac46204f2f09569d8f106ca42fd4"
+    },
+    {
+     "name": "02.opus",
+     "size": 18836,
+     "sha256": "07d02ea5b1e537e8717d6db6d010a6ccee289f173d238197df32bd5ea4a55993"
+    },
+    {
+     "name": "03.opus",
+     "size": 6346,
+     "sha256": "d119500f1f80faaf8d8446cf1f947760acbf8ee95fdf1fe2d661f712a36719f5"
+    },
+    {
+     "name": "04.opus",
+     "size": 6687,
+     "sha256": "1b4f611692879c81505de806ffa09c4366ff743062161c467c184c95252a708c"
+    },
+    {
+     "name": "05.opus",
+     "size": 15487,
+     "sha256": "bcb93f6431a6a06ccae87f49bcc2e6c8703ce7ecdb8bc0b7dfe046d0b012cdca"
+    },
+    {
+     "name": "06.opus",
+     "size": 12508,
+     "sha256": "d96eebc6575ff4fd9eb59d77e150af6cbf5fb24e8918cdacb1f537ce813ac2f5"
+    },
+    {
+     "name": "07.opus",
+     "size": 16768,
+     "sha256": "339d4986268e3d6de385663e9fbf7b4b354ac5616ba70e73a6a0fec5253b2103"
+    },
+    {
+     "name": "08.opus",
+     "size": 12965,
+     "sha256": "49798d573fe394874642fd45a81cd43f28b809f2916fc0560540317b2c475bd0"
+    },
+    {
+     "name": "t01.webp",
+     "size": 9104,
+     "sha256": "436991ffb05d2bc62a04ff92417ee8ab1b43af7720320a94712f95787d395ce6"
+    },
+    {
+     "name": "t02.webp",
+     "size": 8518,
+     "sha256": "ba5db0b2e7cced8cc48403c61de5f853d091a0384c015f958f6162390081f54f"
+    },
+    {
+     "name": "t03.webp",
+     "size": 6786,
+     "sha256": "91022b33609c82f03aaa350238208245996674f0e8c5f0ac60e6b8cce49a3d27"
+    },
+    {
+     "name": "t04.webp",
+     "size": 7174,
+     "sha256": "5c24abf22780e935d5046b6b930f7512b26b682e2142c2159212a0c814024b3f"
+    },
+    {
+     "name": "t05.webp",
+     "size": 8386,
+     "sha256": "a048bcb43018401abf66391ada14813b449aa646a9150f1e7d2f0b383005dd9c"
+    },
+    {
+     "name": "t06.webp",
+     "size": 8478,
+     "sha256": "ff2ddd548ef6c1ad8872fd064d2d8e19fa2cd52abffbdc201bdc432d219fdf6f"
+    },
+    {
+     "name": "t07.webp",
+     "size": 7970,
+     "sha256": "49ef64e6a8e1602eedd87529a8cdd045c4647199604b8bcc56004a7edc62b437"
+    },
+    {
+     "name": "t08.webp",
+     "size": 8614,
+     "sha256": "ca085441ca59ea84fc5767b99574e4f9eba5808e62344fc78dd7c4917cb55c5e"
+    }
+   ],
+   "huella": "6424793b0b2d9a2237df9ac95b303999eed48204b596c1ed2601e8b589156898"
+  },
+  {
+   "id": "amor-animado",
+   "name": "Amor y Cariño 💘",
+   "tray": "tray.png",
+   "animated": true,
+   "emoji": "💘",
+   "categorias": [
+    "amor",
+    "animados"
+   ],
+   "nuevo": true,
+   "stickers": [
+    {
+     "file": "01.webp",
+     "emojis": [
+      "❤️",
+      "🥰"
+     ],
+     "text": "Corazón rojo con cara tierna abrazándose a sí mismo",
+     "sound": "01.opus",
+     "thumb": "t01.webp"
+    },
+    {
+     "file": "02.webp",
+     "emojis": [
+      "🥺",
+      "🧸"
+     ],
+     "text": "Osito de peluche café sosteniendo un globo de corazón rojo, ojos tristes",
+     "sound": "02.opus",
+     "thumb": "t02.webp"
+    },
+    {
+     "file": "03.webp",
+     "emojis": [
+      "😘",
+      "💋"
+     ],
+     "text": "Gatito naranja lanzando un beso con corazoncitos saliendo",
+     "sound": "03.opus",
+     "thumb": "t03.webp"
+    },
+    {
+     "file": "04.webp",
+     "emojis": [
+      "🐧",
+      "💞"
+     ],
+     "text": "Dos pingüinos abrazados con corazones arriba",
+     "sound": "04.opus",
+     "thumb": "t04.webp"
+    },
+    {
+     "file": "05.webp",
+     "emojis": [
+      "😍",
+      "💖"
+     ],
+     "text": "Chica de pelo castaño con ojos en forma de corazón y manos en las mejillas",
+     "sound": "05.opus",
+     "thumb": "t05.webp"
+    },
+    {
+     "file": "06.webp",
+     "emojis": [
+      "🌹",
+      "🐶"
+     ],
+     "text": "Perrito con una rosa roja en la boca, mirada galante",
+     "sound": "06.opus",
+     "thumb": "t06.webp"
+    },
+    {
+     "file": "07.webp",
+     "emojis": [
+      "💔",
+      "📱"
+     ],
+     "text": "Corazón roto llorando con una curita y celular en la mano",
+     "sound": "07.opus",
+     "thumb": "t07.webp"
+    },
+    {
+     "file": "08.webp",
+     "emojis": [
+      "🤗",
+      "🐻"
+     ],
+     "text": "Dos ositos de peluche dándose un abrazo apretado",
+     "sound": "08.opus",
+     "thumb": "t08.webp"
+    }
+   ],
+   "version": "1",
+   "orden": -19,
+   "files": [
+    {
+     "name": "tray.png",
+     "size": 14303,
+     "sha256": "612ad87cd4b4e60a8df3dad1ebdb29e4cabcb06938e3bcf534d2649cdbced010"
+    },
+    {
+     "name": "01.webp",
+     "size": 328648,
+     "sha256": "8bfe5d8a64b604a436904ab6cbe8bb3d5f58a4b2b7330d7b76aa315d33eacc04"
+    },
+    {
+     "name": "02.webp",
+     "size": 490796,
+     "sha256": "05d0b240f6b4b92558bdd66a48383443293ce322fe496f2d9829d4db54101d52"
+    },
+    {
+     "name": "03.webp",
+     "size": 439942,
+     "sha256": "3a72d1a507c4407fb0efe737f7238bdb7445b0848d0e15c086d61fea92d134dd"
+    },
+    {
+     "name": "04.webp",
+     "size": 483366,
+     "sha256": "7264d58826583c3dcc23ebbbd38e0b3d4d1c9e7eb3839903bc95da1c33170a27"
+    },
+    {
+     "name": "05.webp",
+     "size": 429022,
+     "sha256": "24dcad8a3dde8964d796eedb0f98628f6d898e0718ce6dcc49281629db46983a"
+    },
+    {
+     "name": "06.webp",
+     "size": 497546,
+     "sha256": "43d2127ea8cfd966e47453c6ae5891976c555c165b0c2395ed429064bb46bfd2"
+    },
+    {
+     "name": "07.webp",
+     "size": 489016,
+     "sha256": "f9720514ef40bc2d7657e7492bab3e220e9b76d64c6b0186be2a527146d5086f"
+    },
+    {
+     "name": "08.webp",
+     "size": 412758,
+     "sha256": "1df5a2534c1f707e417c2ed1c348ee6ccaf66f19e88f521e299a420d64068760"
+    },
+    {
+     "name": "01.opus",
+     "size": 10216,
+     "sha256": "84eb0b45eec241bb5a070b2c799a95a0d700dfcfafa1f47d04b6999f490b18d8"
+    },
+    {
+     "name": "02.opus",
+     "size": 6196,
+     "sha256": "a559d54ff725d418204d05cafc4f5f7eafb63f69ef5ee2a9492737264b42f167"
+    },
+    {
+     "name": "03.opus",
+     "size": 6917,
+     "sha256": "2e82a00ed9632b9eba2dd08d3dfb1c49972c4f1c39d07d42df76ab5d18fe34e2"
+    },
+    {
+     "name": "04.opus",
+     "size": 10122,
+     "sha256": "a7ecd67d8f29bbb3eba5dea950ff02a10d93a7de76c4f2323fa72fb61c40f5c3"
+    },
+    {
+     "name": "05.opus",
+     "size": 11301,
+     "sha256": "de48467b91212c32b5c8db85f859e2a720fe4f5411f842dd475aca0ff3f360fc"
+    },
+    {
+     "name": "06.opus",
+     "size": 10751,
+     "sha256": "bf9301017de3cd0b0ac9abb6fe8bcb18511b3540c4788518d73a98747a9c690d"
+    },
+    {
+     "name": "07.opus",
+     "size": 17244,
+     "sha256": "5a13ae89ef43b12d25d51f6f96ff57686022a177a1f2b042c8ebf0e1a34dc1e6"
+    },
+    {
+     "name": "08.opus",
+     "size": 10107,
+     "sha256": "8bad4fa8521dd4d62c5435f281ebee06dc7ffae6eb2ca30f13cba6accd094112"
+    },
+    {
+     "name": "t01.webp",
+     "size": 7882,
+     "sha256": "8488cb65e22a5b95dfdb0a8386dc24efb7e977a32d37e4ca5ed3bb3bbef5ed2c"
+    },
+    {
+     "name": "t02.webp",
+     "size": 7400,
+     "sha256": "3323ac4e136f25ebff18418427f476200ffc9bed3599d1e74bf76f19f5a15a25"
+    },
+    {
+     "name": "t03.webp",
+     "size": 6978,
+     "sha256": "ed289928964e62dd8a4f7cce35f3781348791caf8cc5845e6c4a388520f8e546"
+    },
+    {
+     "name": "t04.webp",
+     "size": 7788,
+     "sha256": "84a93ba64a754862a01fe8643332b01170fdc516ab42878b87261f2783f13c20"
+    },
+    {
+     "name": "t05.webp",
+     "size": 8676,
+     "sha256": "e9275283c21c4c8a7280e23ab762cd0acfed6bf3115a07c6dcc0029a45bc9070"
+    },
+    {
+     "name": "t06.webp",
+     "size": 7280,
+     "sha256": "8e4d302b77a3e35796e58f83f2d3a26026a522e1d0f9d7c3ba8e9430d7c039db"
+    },
+    {
+     "name": "t07.webp",
+     "size": 8858,
+     "sha256": "9fadaae4a992d15a385e1e35e82f71bf036c174b21efe5b0f516e44eddff3f19"
+    },
+    {
+     "name": "t08.webp",
+     "size": 9114,
+     "sha256": "ed8bf43f59eb13241eeddb5376dde87b74106173a81bad35183a1cf9b2796691"
+    }
+   ],
+   "huella": "0bf02b3c8ad32cf1275d87bb730ecb790e5051fee5fedb49375aa427c2961ea2"
+  },
+  {
+   "id": "chamba-animada",
+   "name": "Lunes y Chamba 💼",
+   "tray": "tray.png",
+   "animated": true,
+   "emoji": "💼",
+   "categorias": [
+    "chamba",
+    "animados"
+   ],
+   "nuevo": true,
+   "stickers": [
+    {
+     "file": "01.webp",
+     "emojis": [
+      "😩",
+      "☕"
+     ],
+     "text": "Oficinista con ojeras enormes, corbata torcida y taza de café, cara de zombie",
+     "sound": "01.opus",
+     "thumb": "t01.webp"
+    },
+    {
+     "file": "02.webp",
+     "emojis": [
+      "💸",
+      "🤑"
+     ],
+     "text": "Señor feliz con billetes volando a su alrededor",
+     "sound": "02.opus",
+     "thumb": "t02.webp"
+    },
+    {
+     "file": "03.webp",
+     "emojis": [
+      "😵",
+      "💻"
+     ],
+     "text": "Chica dormida sobre el teclado de la computadora con baba",
+     "sound": "03.opus",
+     "thumb": "t03.webp"
+    },
+    {
+     "file": "04.webp",
+     "emojis": [
+      "⏰",
+      "😠"
+     ],
+     "text": "Jefe bigotón señalando un reloj de pared con cara de enojo",
+     "sound": "04.opus",
+     "thumb": "t04.webp"
+    },
+    {
+     "file": "05.webp",
+     "emojis": [
+      "🏃",
+      "💨"
+     ],
+     "text": "Chico corriendo apurado con maletín y tostada en la boca",
+     "sound": "05.opus",
+     "thumb": "t05.webp"
+    },
+    {
+     "file": "06.webp",
+     "emojis": [
+      "💻",
+      "😱"
+     ],
+     "text": "Computadora asustada echando humo con cara de pánico",
+     "sound": "06.opus",
+     "thumb": "t06.webp"
+    },
+    {
+     "file": "07.webp",
+     "emojis": [
+      "🎉",
+      "💃"
+     ],
+     "text": "Señora oficinista bailando feliz con su cartera",
+     "sound": "07.opus",
+     "thumb": "t07.webp"
+    },
+    {
+     "file": "08.webp",
+     "emojis": [
+      "📚",
+      "😮‍💨"
+     ],
+     "text": "Hombre bajo una pila de papeles altísima, cara de resignación",
+     "sound": "08.opus",
+     "thumb": "t08.webp"
+    }
+   ],
+   "version": "1",
+   "orden": -18,
+   "files": [
+    {
+     "name": "tray.png",
+     "size": 14498,
+     "sha256": "750aaaf19aecc05c7274ee674b17956d0b254896060e4c5c13800ee0aa0f68fd"
+    },
+    {
+     "name": "01.webp",
+     "size": 463128,
+     "sha256": "6b01d778e8291d69a50b7832f827e2bc0f116f0e57804bd6b83c4f1ea8fb88ff"
+    },
+    {
+     "name": "02.webp",
+     "size": 479056,
+     "sha256": "6742d39ade2e9258fe228b8ddf18ba1800c5dd436240f9caf3931f0dcc7f5cd3"
+    },
+    {
+     "name": "03.webp",
+     "size": 496888,
+     "sha256": "7c526eb6c8010bd440c762c1852831f07acc8db30ce3f8055022f05706fc40c9"
+    },
+    {
+     "name": "04.webp",
+     "size": 482758,
+     "sha256": "fd3469cdae52ad12aa17a69200c9320cc793d6df0b705762aad59fd145b0d802"
+    },
+    {
+     "name": "05.webp",
+     "size": 478628,
+     "sha256": "df41a398543badeb3ea1d0c84d38e60533f606d0d1eca2efed25df58118d6a23"
+    },
+    {
+     "name": "06.webp",
+     "size": 479992,
+     "sha256": "4c2715eeffcf0e5e05414444a25f2520d4ecbf9d4d906bc743318d08fda139cb"
+    },
+    {
+     "name": "07.webp",
+     "size": 407424,
+     "sha256": "961b6f8e541226a1e2efeadec726248f815f40d57dfeff815f5e60f1c7609b4d"
+    },
+    {
+     "name": "08.webp",
+     "size": 467330,
+     "sha256": "574f17cfb6d93edb4cf2fc64c92a3f4f0dd67e4122d683e95cee1a5a202654cd"
+    },
+    {
+     "name": "01.opus",
+     "size": 12966,
+     "sha256": "88bb4cea620ebbbe9e5c1a1e51becc568976abff88b8db59c6902b73b749e5c5"
+    },
+    {
+     "name": "02.opus",
+     "size": 8962,
+     "sha256": "5c1b5e6a490060f4a5e575149c3fb0611d992e1ed28c089d287aa892373987bb"
+    },
+    {
+     "name": "03.opus",
+     "size": 14728,
+     "sha256": "9cccf2121c7aec9a61380a5b57d8fdea5c78f0b44884138d111cef1e3220a554"
+    },
+    {
+     "name": "04.opus",
+     "size": 7889,
+     "sha256": "70887b57d2152198c7087a2dbd689a1598294f5e99f56a8a45ccd72edad8b50a"
+    },
+    {
+     "name": "05.opus",
+     "size": 17386,
+     "sha256": "f6776ee5d5abe5a99b74ccc3b42f03adde14699a0196c94ae9febecfe57af029"
+    },
+    {
+     "name": "06.opus",
+     "size": 10100,
+     "sha256": "14c3916dca469049de59dd47f4ad42a8578a61b6e88da88b58c0e5cf861fba49"
+    },
+    {
+     "name": "07.opus",
+     "size": 11757,
+     "sha256": "7986d1c01d50602362071527554b260d8586579506db2e4c6a3da89617fe90c5"
+    },
+    {
+     "name": "08.opus",
+     "size": 10956,
+     "sha256": "f61ab8a3ab4583f3996d2247040a05d9e04b4758f96c9d7439e500f1b0e48cd7"
+    },
+    {
+     "name": "t01.webp",
+     "size": 7624,
+     "sha256": "8e17fa375370f7600dd6ce8874f7fc09e7dfa10c0a999c5aec2d350a8a76c9d3"
+    },
+    {
+     "name": "t02.webp",
+     "size": 9128,
+     "sha256": "6e5339c4a0275545fe260de6c62ed8ec7c8b5e6e0c71ebf86c8eb83bde84ab75"
+    },
+    {
+     "name": "t03.webp",
+     "size": 8462,
+     "sha256": "edcd10046eb3d2e4210e7949421adb9667853b1a01f9e8b8dcc7d56817541534"
+    },
+    {
+     "name": "t04.webp",
+     "size": 8260,
+     "sha256": "61123d9cacc85d7b4770020f8bc46c924db4ff9ccc61d593c8ce4e4582c751ca"
+    },
+    {
+     "name": "t05.webp",
+     "size": 9010,
+     "sha256": "5884cce39ee9ed140c924d6dee95c922d020d2d6aea3e622ab65593201052937"
+    },
+    {
+     "name": "t06.webp",
+     "size": 8596,
+     "sha256": "0a68b5bad460dad7d3b3abc3859cea574aea60578eea6745978aeee324f39dbf"
+    },
+    {
+     "name": "t07.webp",
+     "size": 7040,
+     "sha256": "d7ff36574c4ad7a83927afba7c0588f1ce306daf1a67ee9b2ba2c120b7678d34"
+    },
+    {
+     "name": "t08.webp",
+     "size": 9032,
+     "sha256": "29d712471a5bb9bde09ca556222dbde16682b0f38592a0cf5da220a9793421e1"
+    }
+   ],
+   "huella": "8b7befc92bfd1dab10e81cb27764ff0cd0513849ef1311b83154ce282fb6a858"
+  },
+  {
+   "id": "comida-animada",
+   "name": "Hambre y Comida 🍗",
+   "tray": "tray.png",
+   "animated": true,
+   "emoji": "🍗",
+   "categorias": [
+    "comida",
+    "animados",
+    "peru"
+   ],
+   "nuevo": true,
+   "stickers": [
+    {
+     "file": "01.webp",
+     "emojis": [
+      "🍗",
+      "😋"
+     ],
+     "text": "Pollo a la brasa dorado con cara feliz y papas fritas al lado",
+     "sound": "01.opus",
+     "thumb": "t01.webp"
+    },
+    {
+     "file": "02.webp",
+     "emojis": [
+      "🐟",
+      "🍋"
+     ],
+     "text": "Plato de ceviche peruano con limón y ají, el plato guiñando el ojo",
+     "sound": "02.opus",
+     "thumb": "t02.webp"
+    },
+    {
+     "file": "03.webp",
+     "emojis": [
+      "🤤",
+      "🍴"
+     ],
+     "text": "Niño con servilleta al cuello, cubiertos en las manos y baba de hambre",
+     "sound": "03.opus",
+     "thumb": "t03.webp"
+    },
+    {
+     "file": "04.webp",
+     "emojis": [
+      "🫃",
+      "😮‍💨"
+     ],
+     "text": "Señor tocándose la panza enorme después de comer, satisfecho",
+     "sound": "04.opus",
+     "thumb": "t04.webp"
+    },
+    {
+     "file": "05.webp",
+     "emojis": [
+      "🥪",
+      "☀️"
+     ],
+     "text": "Pan con chicharrón sonriente con camote y salsa criolla",
+     "sound": "05.opus",
+     "thumb": "t05.webp"
+    },
+    {
+     "file": "06.webp",
+     "emojis": [
+      "🍕",
+      "😋"
+     ],
+     "text": "Chica comiendo una pizza enorme muy feliz",
+     "sound": "06.opus",
+     "thumb": "t06.webp"
+    },
+    {
+     "file": "07.webp",
+     "emojis": [
+      "🍮",
+      "😅"
+     ],
+     "text": "Gelatina roja temblando asustada en un plato",
+     "sound": "07.opus",
+     "thumb": "t07.webp"
+    },
+    {
+     "file": "08.webp",
+     "emojis": [
+      "🍔",
+      "📱"
+     ],
+     "text": "Hamburguesa gigante con cara traviesa y celular",
+     "sound": "08.opus",
+     "thumb": "t08.webp"
+    }
+   ],
+   "version": "1",
+   "orden": -17,
+   "files": [
+    {
+     "name": "tray.png",
+     "size": 14177,
+     "sha256": "42b3c1fe3523a171a389206865fa58bc8ffef92aaa038ca61572a3a870528b68"
+    },
+    {
+     "name": "01.webp",
+     "size": 493614,
+     "sha256": "c8ea516ad7d876f4dbc65d8bba7d76d8b6c8cc8fdc83ea8d937770d04a1aa4a3"
+    },
+    {
+     "name": "02.webp",
+     "size": 478048,
+     "sha256": "3af2f140cab7832776a7e1cb322e6ccc209bb8063724e4e9ffc134434cdf3b83"
+    },
+    {
+     "name": "03.webp",
+     "size": 491484,
+     "sha256": "6a781d7b27f1d37dbadcfa140040f8eb03c93127a037947ec2ce201c7232b7e9"
+    },
+    {
+     "name": "04.webp",
+     "size": 365248,
+     "sha256": "a85b1cd3e8fa504146f7f8e54ff4ca2a2861f11a86686e3e2b0061f03ae31382"
+    },
+    {
+     "name": "05.webp",
+     "size": 483244,
+     "sha256": "a875f46401ece1454fd1c5d37aaf4a3e34fa7dbddc350b7ddd5366fc3a5a9686"
+    },
+    {
+     "name": "06.webp",
+     "size": 480112,
+     "sha256": "3ed30b271de59dfc9e7ab67c8a330fc9506e6b58a64f038fbb05b3d20d651709"
+    },
+    {
+     "name": "07.webp",
+     "size": 495900,
+     "sha256": "c5f7c4224ac4651319b5c4c374affd530b361c87c156d06338d2fdf64ff4451d"
+    },
+    {
+     "name": "08.webp",
+     "size": 494840,
+     "sha256": "0e3bf236069fd0d703f265da6618a547022f6a20e977f0632f851714e810a381"
+    },
+    {
+     "name": "01.opus",
+     "size": 11286,
+     "sha256": "0b1160b10355307a07ecf9d4e2c6478117fcdd05dacc2c95d2519d336788ae52"
+    },
+    {
+     "name": "02.opus",
+     "size": 7058,
+     "sha256": "d75e0d09e13703c149ee21a81325545f259bd3e531129a11924251538524b30a"
+    },
+    {
+     "name": "03.opus",
+     "size": 13734,
+     "sha256": "e9f2aa13e9de5c34b5af82ba2eb9c82a27be64acdaa60e8b64ef05abbd5e0677"
+    },
+    {
+     "name": "04.opus",
+     "size": 11731,
+     "sha256": "33ab2e4ac194358488927f18e4ef51b305fbfcbbd8f8af882de3b4db352c3995"
+    },
+    {
+     "name": "05.opus",
+     "size": 10422,
+     "sha256": "842144e0cb158922894be5d9ee1f3609f1a5f477d981e27ee882498ab9c9f351"
+    },
+    {
+     "name": "06.opus",
+     "size": 12158,
+     "sha256": "c632678d8b99ea71e47d89d136ec9c5e5525635b8139fa5bbbcde8cb4ad31eb7"
+    },
+    {
+     "name": "07.opus",
+     "size": 12576,
+     "sha256": "c37806d4a99f1bcf5bbbc0b9e7cff0213253a0fd90dd0d6f27319820cc927624"
+    },
+    {
+     "name": "08.opus",
+     "size": 8962,
+     "sha256": "b88d411f0d513b4c8708b8f5d91d151b01fe03804491b1ee299a3d9a7f39ec36"
+    },
+    {
+     "name": "t01.webp",
+     "size": 8458,
+     "sha256": "cac9b49593bc3796bd945451183dbbb02cba6f277a6cc15b3f62e73cfcdccda2"
+    },
+    {
+     "name": "t02.webp",
+     "size": 9302,
+     "sha256": "d95fdbecea16ea3b7c9e45d20385c139c0437f950ead3029398ca3e4c083ae94"
+    },
+    {
+     "name": "t03.webp",
+     "size": 8098,
+     "sha256": "f3703b9ae07601865f98e819f29f60594ad8985db293a24b3f076d2425b4f146"
+    },
+    {
+     "name": "t04.webp",
+     "size": 7852,
+     "sha256": "07232869a9a08e29ca8865da5fefc8968bc2c77a43c771edd8ae383728b2e8d1"
+    },
+    {
+     "name": "t05.webp",
+     "size": 8340,
+     "sha256": "9098a69c74a5bfb44e57fec2003d47c0931fa518bc97189f78c2c5211344dc71"
+    },
+    {
+     "name": "t06.webp",
+     "size": 7448,
+     "sha256": "d7328e477001799a838961d201a2c9e9a743e98d383b3919d20af9c86e59afd8"
+    },
+    {
+     "name": "t07.webp",
+     "size": 8632,
+     "sha256": "1d4ee5c187ae946dacab7b5b477f96d188b8b8df69efcfc686e997b20980afe1"
+    },
+    {
+     "name": "t08.webp",
+     "size": 9012,
+     "sha256": "47a4d7a7ca2dabe4e1fd4311d076dd0578d33eb707c823f97b8e72074567e550"
+    }
+   ],
+   "huella": "6dfa78564e7948e7f4bc5074b086e4e85aef2370b4f59c27e66cfc255fdef76c"
+  },
+  {
+   "id": "fiesta-animada",
+   "name": "Fiesta y Juerga 🎉",
+   "tray": "tray.png",
+   "animated": true,
+   "emoji": "🎉",
+   "categorias": [
+    "fiesta",
+    "animados"
+   ],
+   "nuevo": true,
+   "stickers": [
+    {
+     "file": "01.webp",
+     "emojis": [
+      "🕺",
+      "🎶"
+     ],
+     "text": "Chico bailando con lentes de fiesta y camisa de colores",
+     "sound": "01.opus",
+     "thumb": "t01.webp"
+    },
+    {
+     "file": "02.webp",
+     "emojis": [
+      "🥂",
+      "🎉"
+     ],
+     "text": "Dos vasos de refresco chocando con espuma saltando",
+     "sound": "02.opus",
+     "thumb": "t02.webp"
+    },
+    {
+     "file": "03.webp",
+     "emojis": [
+      "🥳",
+      "🎊"
+     ],
+     "text": "Señora con matraca y serpentinas, cara de alegría",
+     "sound": "03.opus",
+     "thumb": "t03.webp"
+    },
+    {
+     "file": "04.webp",
+     "emojis": [
+      "🤕",
+      "😵"
+     ],
+     "text": "Chico con bolsa de hielo en la cabeza y ojeras, cara de malestar",
+     "sound": "04.opus",
+     "thumb": "t04.webp"
+    },
+    {
+     "file": "05.webp",
+     "emojis": [
+      "🪩",
+      "✨"
+     ],
+     "text": "Bola de disco plateada con cara y lentes, brillando",
+     "sound": "05.opus",
+     "thumb": "t05.webp"
+    },
+    {
+     "file": "06.webp",
+     "emojis": [
+      "🕺",
+      "😂"
+     ],
+     "text": "Tío bailando con la corbata amarrada en la cabeza",
+     "sound": "06.opus",
+     "thumb": "t06.webp"
+    },
+    {
+     "file": "07.webp",
+     "emojis": [
+      "🎂",
+      "🎈"
+     ],
+     "text": "Torta de cumpleaños con velas encendidas y cara feliz",
+     "sound": "07.opus",
+     "thumb": "t07.webp"
+    },
+    {
+     "file": "08.webp",
+     "emojis": [
+      "📣",
+      "🔥"
+     ],
+     "text": "Chica con megáfono rojo animando",
+     "sound": "08.opus",
+     "thumb": "t08.webp"
+    }
+   ],
+   "version": "1",
+   "orden": -16,
+   "files": [
+    {
+     "name": "tray.png",
+     "size": 12141,
+     "sha256": "1fd309b9ffa1e687a846dd8abbb96230a62026bbeae5dcc61cb26c80d58827d1"
+    },
+    {
+     "name": "01.webp",
+     "size": 490320,
+     "sha256": "58efdd74c0b21f92eee7944cbc59bf80f9cf60a3a79e62c528bc5210eaa66b18"
+    },
+    {
+     "name": "02.webp",
+     "size": 500392,
+     "sha256": "e8727b63a903b4a19726ad1c8bb029436d0c1b17090d5ee6ae13bdfc972e6bd2"
+    },
+    {
+     "name": "03.webp",
+     "size": 496284,
+     "sha256": "aac08b3d52a0758d3bd8dde3d69a55b492e63cc3c76327c74633787e4a6599c1"
+    },
+    {
+     "name": "04.webp",
+     "size": 497776,
+     "sha256": "e01d43881e34038d08340da032f765cf49dbeb0aa98bf75d34ae4558dcdbc647"
+    },
+    {
+     "name": "05.webp",
+     "size": 476024,
+     "sha256": "340bd370e91bd9eaef5d9e09113f29fb8df4b84e929cc9f24133a3e7211c775e"
+    },
+    {
+     "name": "06.webp",
+     "size": 476852,
+     "sha256": "926044aab8d31ed866c3b2939b52cdea75a92f25dbf08ccacd99fe62e38c66d8"
+    },
+    {
+     "name": "07.webp",
+     "size": 487796,
+     "sha256": "024df7d595865e2a672ff961c31b20a791caf98623c1e94ca7bc546f0ae359ec"
+    },
+    {
+     "name": "08.webp",
+     "size": 472496,
+     "sha256": "f50b6ccc4d3dae94975121cdfa75a3739dad3f01874df6f65056a6f23a5284c2"
+    },
+    {
+     "name": "01.opus",
+     "size": 15656,
+     "sha256": "ccad6dc66befe7e2c6248a43827bdf480a481f4f9880a010598510819cab0bff"
+    },
+    {
+     "name": "02.opus",
+     "size": 10972,
+     "sha256": "63a10cdd545e3a24d608bbe4ba501f18fa43fe9ce79e7e3b771793f9ce19d5f4"
+    },
+    {
+     "name": "03.opus",
+     "size": 12726,
+     "sha256": "061cf26a862f697e37dfad71acadfb061ca9182ec046c4579b417b4ea041b2ee"
+    },
+    {
+     "name": "04.opus",
+     "size": 20550,
+     "sha256": "82398ac53409daa2ef02bbfe72724f85c408290c9abf4b8cc4dd68e0d2a6be4a"
+    },
+    {
+     "name": "05.opus",
+     "size": 8966,
+     "sha256": "d5839a4f68a6a078b5d4e51602b26ad2727f2eaf551abf3579b3a4e312060317"
+    },
+    {
+     "name": "06.opus",
+     "size": 11002,
+     "sha256": "eede257409e50336e449072393afd81f6f07275e6b3ecea57868796d812d28f6"
+    },
+    {
+     "name": "07.opus",
+     "size": 10391,
+     "sha256": "7076fe61211c604d0ae6ad65b0138a2c9fb64d33f208ad87f6e81ec89140fc5b"
+    },
+    {
+     "name": "08.opus",
+     "size": 12784,
+     "sha256": "49c8761fcf5de11118d8c170ec2f8e3d77ed1aae623ffdd4fbbf741d8976ef4c"
+    },
+    {
+     "name": "t01.webp",
+     "size": 7718,
+     "sha256": "909f5e8eb447fa7cf1c46147740154f24d285f30c6f44251c6f009809dc95947"
+    },
+    {
+     "name": "t02.webp",
+     "size": 9250,
+     "sha256": "6703c81c1bc749ad818a02d458048b4135f548bc79e432d84cfb0f8b79a4189f"
+    },
+    {
+     "name": "t03.webp",
+     "size": 8924,
+     "sha256": "93860db6a99080dcfeab460fc9d494dfd7d7d8442c9ba2db74893730b0b49ff9"
+    },
+    {
+     "name": "t04.webp",
+     "size": 8454,
+     "sha256": "acc68e06b0b29aeff18147170d13fc30f8fe3adc6a1b3898d667cc20aa9abba8"
+    },
+    {
+     "name": "t05.webp",
+     "size": 9270,
+     "sha256": "74a36f49b1ccd931c94b25121671e9e46ded0aed7f19fc29b1c137105cd928b6"
+    },
+    {
+     "name": "t06.webp",
+     "size": 8318,
+     "sha256": "2de052040fcca7e1de368d624e94c323b086df49f33fb1bfa5fc13f367c53ba8"
+    },
+    {
+     "name": "t07.webp",
+     "size": 10372,
+     "sha256": "fbd0fbc86a59e967d88100b625ea33eab44d52197a417d512ddf06d1940110d4"
+    },
+    {
+     "name": "t08.webp",
+     "size": 8810,
+     "sha256": "a4aea19dd73cfd6a9d36dffc0d88fb14f48117675610b5b05bde0d20424762e3"
+    }
+   ],
+   "huella": "76227bc9a2cbd2301f53b7f59300182d48762e5f00c37c8f949439e94c2408b5"
+  },
+  {
+   "id": "chismes-animados",
+   "name": "Chismes del Grupo 👀",
+   "tray": "tray.png",
+   "animated": true,
+   "emoji": "👀",
+   "categorias": [
+    "chisme",
+    "animados",
+    "memes"
+   ],
+   "nuevo": true,
+   "stickers": [
+    {
+     "file": "01.webp",
+     "emojis": [
+      "👀",
+      "🤫"
+     ],
+     "text": "Señora con rulos espiando con binoculares desde una ventana",
+     "sound": "01.opus",
+     "thumb": "t01.webp"
+    },
+    {
+     "file": "02.webp",
+     "emojis": [
+      "🍿",
+      "👀"
+     ],
+     "text": "Chica comiendo canchita de un tazón con ojos muy atentos",
+     "sound": "02.opus",
+     "thumb": "t02.webp"
+    },
+    {
+     "file": "03.webp",
+     "emojis": [
+      "🔍",
+      "🤨"
+     ],
+     "text": "Gato detective con lupa y sombrero",
+     "sound": "03.opus",
+     "thumb": "t03.webp"
+    },
+    {
+     "file": "04.webp",
+     "emojis": [
+      "🦜",
+      "🎙️"
+     ],
+     "text": "Loro de colores hablando sin parar por un celular",
+     "sound": "04.opus",
+     "thumb": "t04.webp"
+    },
+    {
+     "file": "05.webp",
+     "emojis": [
+      "😱",
+      "🫢"
+     ],
+     "text": "Señora tapándose la boca con las dos manos, ojos muy abiertos",
+     "sound": "05.opus",
+     "thumb": "t05.webp"
+    },
+    {
+     "file": "06.webp",
+     "emojis": [
+      "🙋",
+      "😇"
+     ],
+     "text": "Chico señalándose a sí mismo con cara de inocente",
+     "sound": "06.opus",
+     "thumb": "t06.webp"
+    },
+    {
+     "file": "07.webp",
+     "emojis": [
+      "👀",
+      "🧱"
+     ],
+     "text": "Dos ojos grandes asomándose detrás de una pared",
+     "sound": "07.opus",
+     "thumb": "t07.webp"
+    },
+    {
+     "file": "08.webp",
+     "emojis": [
+      "🍵",
+      "🤭"
+     ],
+     "text": "Abuelita tomando té con sonrisa pícara",
+     "sound": "08.opus",
+     "thumb": "t08.webp"
+    }
+   ],
+   "version": "1",
+   "orden": -15,
+   "files": [
+    {
+     "name": "tray.png",
+     "size": 16241,
+     "sha256": "c4bc426f20c714b6f30858a3513a6f16967b6f147fd3f31004f62f66e53b942f"
+    },
+    {
+     "name": "01.webp",
+     "size": 464526,
+     "sha256": "cd9b39d2ae06e64bd5256bc46e7679b02a27c4b37e95becd29ea169a2446d09c"
+    },
+    {
+     "name": "02.webp",
+     "size": 487152,
+     "sha256": "55a22871fffe639e4ed633307ee2ee6a5bac92e2703e37caa596b3d64696fbcc"
+    },
+    {
+     "name": "03.webp",
+     "size": 477668,
+     "sha256": "f703604b5e0449e646151d36090fa396c7c4f1c13720fdeb3aed1290f753f852"
+    },
+    {
+     "name": "04.webp",
+     "size": 477088,
+     "sha256": "72dfe48c4a5c9d1a1bd12d9d23ea8102871179d942c88d0f1dfd156e13e77844"
+    },
+    {
+     "name": "05.webp",
+     "size": 467418,
+     "sha256": "439c741e01ad3d223abdbc86bc1ca3d0be515370e1124885689c6489732a75ac"
+    },
+    {
+     "name": "06.webp",
+     "size": 490066,
+     "sha256": "edba1ea043a9a80ca3fe135d723ab802339392e583fa4a33d51f7a128e86fdb1"
+    },
+    {
+     "name": "07.webp",
+     "size": 299416,
+     "sha256": "f7b3e5472bdf43704f61d7ddb2b5774c11c79967927750a1a2b8d85778152ac3"
+    },
+    {
+     "name": "08.webp",
+     "size": 480974,
+     "sha256": "b5b537d1e63a1f0aa981df05f0001f23d4443b0b408deefbd474866132a4d714"
+    },
+    {
+     "name": "01.opus",
+     "size": 10413,
+     "sha256": "b32f98729cbf1d82ad84078f34781198ad4c1a0d6647fb39bd622daf46388676"
+    },
+    {
+     "name": "02.opus",
+     "size": 11007,
+     "sha256": "400f0d62501ac69a220331110990e3365db72203de2285b70a568735c8eef63a"
+    },
+    {
+     "name": "03.opus",
+     "size": 8496,
+     "sha256": "4b746469b0c1bb98b59fc521c87e6e70c5a43794411dab8f8fb1cfb1d17ca585"
+    },
+    {
+     "name": "04.opus",
+     "size": 12813,
+     "sha256": "88af2aaa5241c778f715e3b6129b246c6640396d2331ee16a044e4447a134d23"
+    },
+    {
+     "name": "05.opus",
+     "size": 9732,
+     "sha256": "02dedf41271aa3ced9b6b76758fcd0cdf025eef050a5a626a96af31469aaed42"
+    },
+    {
+     "name": "06.opus",
+     "size": 10210,
+     "sha256": "5b96398a99b05b82165bab3109fadf7adc62b81ce982449eec9496237f673487"
+    },
+    {
+     "name": "07.opus",
+     "size": 6627,
+     "sha256": "d9adad46ffff8714198b8f2f79d3d0a3c2d73b0af4c267bce52e2604df51b6ff"
+    },
+    {
+     "name": "08.opus",
+     "size": 9235,
+     "sha256": "ce211b91c217f9030fa0525886f4e1aa8f833a2aeaab0d36ed3375b1aa0cb147"
+    },
+    {
+     "name": "t01.webp",
+     "size": 9490,
+     "sha256": "2a938c5a92de3d061f8361f5cc96988ce7e40d08b115d669bc00b3f77874c1e8"
+    },
+    {
+     "name": "t02.webp",
+     "size": 7948,
+     "sha256": "04919965e64a76cd539aa4f16172bfdaa7d97b97eb40cef2887901d821b6064f"
+    },
+    {
+     "name": "t03.webp",
+     "size": 8746,
+     "sha256": "4faa525e247093ca6710839d616949ade912a98037379b443b09af9aef68074a"
+    },
+    {
+     "name": "t04.webp",
+     "size": 9164,
+     "sha256": "3b2784b21086d6fbd7ac15280f805b0b1569a91bad4653336eea3ff771a70b33"
+    },
+    {
+     "name": "t05.webp",
+     "size": 8380,
+     "sha256": "fa744864d1cc3a82f21d2b17d800740d722502e5e0f767211555200d3fc457ce"
+    },
+    {
+     "name": "t06.webp",
+     "size": 6944,
+     "sha256": "1ea4b0787087b45b418acec4114679d7791b59e76711f62f58066212f6bae485"
+    },
+    {
+     "name": "t07.webp",
+     "size": 5330,
+     "sha256": "0301c1d0b05d77e7560a576436d9cca3d715d0e1df3cf8e5244ba74516508fa6"
+    },
+    {
+     "name": "t08.webp",
+     "size": 9060,
+     "sha256": "0f86f419f1a2ba15ebfe8c4db8a6e427ea7668b596d3a4dfa689a23bb9a57c0f"
+    }
+   ],
+   "huella": "5b0937ad4aa95cbccd6a6424a857058a7a98c3ea2aa49739129764de560c7155"
+  },
+  {
+   "id": "animalitos-animados",
+   "name": "Animalitos Locos 🐾",
+   "tray": "tray.png",
+   "animated": true,
+   "emoji": "🐾",
+   "categorias": [
+    "animales",
+    "animados",
+    "memes"
+   ],
+   "nuevo": true,
+   "stickers": [
+    {
+     "file": "01.webp",
+     "emojis": [
+      "🐹",
+      "💃"
+     ],
+     "text": "Cuy peruano bailando con chullo de colores",
+     "sound": "01.opus",
+     "thumb": "t01.webp"
+    },
+    {
+     "file": "02.webp",
+     "emojis": [
+      "🦙",
+      "💦"
+     ],
+     "text": "Llama andina blanca escupiendo con cara de desprecio",
+     "sound": "02.opus",
+     "thumb": "t02.webp"
+    },
+    {
+     "file": "03.webp",
+     "emojis": [
+      "🐕",
+      "💨"
+     ],
+     "text": "Perro salchicha corriendo feliz con las orejas al viento",
+     "sound": "03.opus",
+     "thumb": "t03.webp"
+    },
+    {
+     "file": "04.webp",
+     "emojis": [
+      "🐱",
+      "🥛"
+     ],
+     "text": "Gato gris empujando un vaso desde la mesa con cara traviesa",
+     "sound": "04.opus",
+     "thumb": "t04.webp"
+    },
+    {
+     "file": "05.webp",
+     "emojis": [
+      "🦆",
+      "😎"
+     ],
+     "text": "Pato amarillo con gorra al revés y cadena dorada, pose de rapero",
+     "sound": "05.opus",
+     "thumb": "t05.webp"
+    },
+    {
+     "file": "06.webp",
+     "emojis": [
+      "🦥",
+      "😌"
+     ],
+     "text": "Oso perezoso colgado de una rama sonriendo con calma",
+     "sound": "06.opus",
+     "thumb": "t06.webp"
+    },
+    {
+     "file": "07.webp",
+     "emojis": [
+      "🐔",
+      "😱"
+     ],
+     "text": "Gallina blanca corriendo asustada con plumas volando",
+     "sound": "07.opus",
+     "thumb": "t07.webp"
+    },
+    {
+     "file": "08.webp",
+     "emojis": [
+      "👑",
+      "🐧"
+     ],
+     "text": "Pingüino con corona dorada y capa roja, pose de rey",
+     "sound": "08.opus",
+     "thumb": "t08.webp"
+    }
+   ],
+   "version": "1",
+   "orden": -14,
+   "files": [
+    {
+     "name": "tray.png",
+     "size": 13630,
+     "sha256": "870f168fa30f84e0bc77ff25f6a4524c42f1ae4d37e3a7cd4fe82c20b3639117"
+    },
+    {
+     "name": "01.webp",
+     "size": 469050,
+     "sha256": "81f7359654e99c606aa6c32875eb30a17e3d5052688125cb5da82ddbb24e59dd"
+    },
+    {
+     "name": "02.webp",
+     "size": 436148,
+     "sha256": "ffdf77f429a7d366db0acab6e3bcab0982c106e04f1508fedde7b7d110a09038"
+    },
+    {
+     "name": "03.webp",
+     "size": 495110,
+     "sha256": "02201b5bbea5d79807e02e3c7e1827f5dca62831e026d12bb56481482f14a1c1"
+    },
+    {
+     "name": "04.webp",
+     "size": 441796,
+     "sha256": "3a448c736e5bae5c6af290540b41e89daec7be431fdeda968afa035a1535cf18"
+    },
+    {
+     "name": "05.webp",
+     "size": 480964,
+     "sha256": "d1563a367a6689eec0bb4bd41ad5ac954265db0c489ebd967cad6893a424f412"
+    },
+    {
+     "name": "06.webp",
+     "size": 496932,
+     "sha256": "4d5257416cee3a9891fbf00a70161fb57eba24e84793d80f355bfc61e265c8f7"
+    },
+    {
+     "name": "07.webp",
+     "size": 488334,
+     "sha256": "a6ee2a28a1a6b13ebf192b9ec7143f675196bc85f431c3c015553b1974e7d027"
+    },
+    {
+     "name": "08.webp",
+     "size": 346344,
+     "sha256": "e4490c2c80a01c89a66c4a83eb97305ab23b6d5ab7aedbd8a6ae9158762cf7f8"
+    },
+    {
+     "name": "01.opus",
+     "size": 10234,
+     "sha256": "7db568d72398968527835705a6c95c3500a7d4d5778cda62555b4c9a91b209b5"
+    },
+    {
+     "name": "02.opus",
+     "size": 5738,
+     "sha256": "06bf94e6e709782add7edf937fba627e7757e884811e57e2b565817a2dfcb66d"
+    },
+    {
+     "name": "03.opus",
+     "size": 10933,
+     "sha256": "6ed4d7e5904ebccaa3134c713b323e9cb3374daefadf59c35aeb8b85726ebc01"
+    },
+    {
+     "name": "04.opus",
+     "size": 10827,
+     "sha256": "bf865a146da861044ec7f4bb0595ecb813a868b90d2ff2122faa2fb4fc937f8e"
+    },
+    {
+     "name": "05.opus",
+     "size": 7362,
+     "sha256": "7604bb1a2bebbf55f28a124ea5fd848cd1dddc188b3e6d0a1fd26b99bf585621"
+    },
+    {
+     "name": "06.opus",
+     "size": 8959,
+     "sha256": "b1ff064ba072fb8be51cd7cbc38896366736d7084b24d66cb13902d11962e1bb"
+    },
+    {
+     "name": "07.opus",
+     "size": 11586,
+     "sha256": "876a628f368bedb93b352a0e1d23de7ae78594d7c90fbfafcef3ca4c1e180a9a"
+    },
+    {
+     "name": "08.opus",
+     "size": 8689,
+     "sha256": "b053bb9d799a955f16d916a3786254d4198c4ff4b565e0f5fa6f0402b2f0f6cd"
+    },
+    {
+     "name": "t01.webp",
+     "size": 8578,
+     "sha256": "3a0706f83ce300b2581deedb2df35e1c22972eea3993aa3a56d9e89b0d1f5629"
+    },
+    {
+     "name": "t02.webp",
+     "size": 6420,
+     "sha256": "9220ad799b149566fec456718e802281c23d6da2688643b616953de21a67a856"
+    },
+    {
+     "name": "t03.webp",
+     "size": 9276,
+     "sha256": "12fa647a82df1773439da94615d940b1c779681a2c47d6d6f358deaf6911bdd7"
+    },
+    {
+     "name": "t04.webp",
+     "size": 6896,
+     "sha256": "9c94e498c8f5e56e5ab673bd11601cee38c0d01e58cdbc4b32a25f53c00d91a2"
+    },
+    {
+     "name": "t05.webp",
+     "size": 7634,
+     "sha256": "9d1bbafb45fd0886faccd3d0c94d7420f40fb6755f78b1fe039e332a06e08edf"
+    },
+    {
+     "name": "t06.webp",
+     "size": 8196,
+     "sha256": "49ef538b52367486efbb8042c6312686b2254ec0902ba6ee89ede231d17f8678"
+    },
+    {
+     "name": "t07.webp",
+     "size": 8608,
+     "sha256": "b6bdb5cbd9c427d03c1cff24e16152f09dc99830fb4f523b6a79952ded91e9aa"
+    },
+    {
+     "name": "t08.webp",
+     "size": 7664,
+     "sha256": "f39c033293ca225f010639616c85291f8f0a359ce0f162846dd396790c4b4449"
+    }
+   ],
+   "huella": "5019ce4d610af8abb34729cf48133274d7f7d3a7d9a92bab8b4ccf339e8de711"
+  },
+  {
+   "id": "mama-animada",
+   "name": "Mamá Latina 👩‍👧",
+   "tray": "tray.png",
+   "animated": true,
+   "emoji": "👩",
+   "categorias": [
+    "familia",
+    "animados",
+    "memes"
+   ],
+   "nuevo": true,
+   "stickers": [
+    {
+     "file": "01.webp",
+     "emojis": [
+      "🩴",
+      "😡"
+     ],
+     "text": "Mamá latina enojada levantando una chancla",
+     "sound": "01.opus",
+     "thumb": "t01.webp"
+    },
+    {
+     "file": "02.webp",
+     "emojis": [
+      "🥄",
+      "🍲"
+     ],
+     "text": "Mamá con delantal y cucharón de palo, cara de pregunta",
+     "sound": "02.opus",
+     "thumb": "t02.webp"
+    },
+    {
+     "file": "03.webp",
+     "emojis": [
+      "🧥",
+      "🥶"
+     ],
+     "text": "Mamá sosteniendo una casaca abrigadora con cara seria",
+     "sound": "03.opus",
+     "thumb": "t03.webp"
+    },
+    {
+     "file": "04.webp",
+     "emojis": [
+      "🧹",
+      "😤"
+     ],
+     "text": "Mamá con escoba y manos en la cintura",
+     "sound": "04.opus",
+     "thumb": "t04.webp"
+    },
+    {
+     "file": "05.webp",
+     "emojis": [
+      "📱",
+      "😟"
+     ],
+     "text": "Mamá hablando por celular con cara preocupada",
+     "sound": "05.opus",
+     "thumb": "t05.webp"
+    },
+    {
+     "file": "06.webp",
+     "emojis": [
+      "😠",
+      "🏠"
+     ],
+     "text": "Mamá con mirada fulminante y sonrisa tensa",
+     "sound": "06.opus",
+     "thumb": "t06.webp"
+    },
+    {
+     "file": "07.webp",
+     "emojis": [
+      "💡",
+      "😒"
+     ],
+     "text": "Mamá apagando el interruptor de la luz con cara de fastidio",
+     "sound": "07.opus",
+     "thumb": "t07.webp"
+    },
+    {
+     "file": "08.webp",
+     "emojis": [
+      "🥰",
+      "💕"
+     ],
+     "text": "Mamá abrazando a su hijo con corazones alrededor",
+     "sound": "08.opus",
+     "thumb": "t08.webp"
+    }
+   ],
+   "version": "1",
+   "orden": -13,
+   "files": [
+    {
+     "name": "tray.png",
+     "size": 14299,
+     "sha256": "482d6b9db95d0ead201c8074fe07d3016619ffe2e16004f2543e35f675677f3c"
+    },
+    {
+     "name": "01.webp",
+     "size": 481216,
+     "sha256": "74dfcc06aa3f70e71de046edb4124d1a728ed2c0021a0d2927bfaa6479e17080"
+    },
+    {
+     "name": "02.webp",
+     "size": 490318,
+     "sha256": "fac6f31273f0fb999d2b17f94d147739db6337f5cc935bfa62cb82d84d2e09c8"
+    },
+    {
+     "name": "03.webp",
+     "size": 495662,
+     "sha256": "38059034661f498cf64edd056caa339b0e89479757b2beabbe6d17ce66abf130"
+    },
+    {
+     "name": "04.webp",
+     "size": 478180,
+     "sha256": "6dc210abe50d5f1e6cf79e6b76088e7174d0d38bf3eb6250cb6ef00a14456465"
+    },
+    {
+     "name": "05.webp",
+     "size": 478800,
+     "sha256": "564d812437d750edd902bf6564ad357d4d10bfd0814fe7653e553ec6ab9a706d"
+    },
+    {
+     "name": "06.webp",
+     "size": 471506,
+     "sha256": "c594c430e0eedab8768814c580dcfb7693b4af2f94fb6be4ade9fd3350b6da86"
+    },
+    {
+     "name": "07.webp",
+     "size": 436064,
+     "sha256": "2b7b186b329f7ba02d773443ebadf88857305db0c927d83e79d745ff1def0ac5"
+    },
+    {
+     "name": "08.webp",
+     "size": 407044,
+     "sha256": "159c30c21826a416490d439ec1c1c50eca4dc45d8fdbbfcd121b8901109937a9"
+    },
+    {
+     "name": "01.opus",
+     "size": 6738,
+     "sha256": "cc09fe19897ffa7b184d8bfc95685c41c6424ec2fb0964f6cac27209fa212e2b"
+    },
+    {
+     "name": "02.opus",
+     "size": 8596,
+     "sha256": "a205d9a4d9d6f0b9e5ec833856bea9f8ab340ec3a62bd093691d9864976affbf"
+    },
+    {
+     "name": "03.opus",
+     "size": 10114,
+     "sha256": "20da9946529e066ced8f6a16aad88c46b99e9d34660156d4d1c7cfc04932c613"
+    },
+    {
+     "name": "04.opus",
+     "size": 12344,
+     "sha256": "d8a89262f35dee36ea4f8580e3846bcf8f01c211a29dd66fb1f84ba99678cf34"
+    },
+    {
+     "name": "05.opus",
+     "size": 10798,
+     "sha256": "b5583233b00a85ad45d58d31229cd50dadb50c62d2a20e93e6bf3bce9e67506b"
+    },
+    {
+     "name": "06.opus",
+     "size": 12616,
+     "sha256": "e4b453899db0166eb1667bb1d504323f716fd608fb98445363d6ee4f884a3cf8"
+    },
+    {
+     "name": "07.opus",
+     "size": 16665,
+     "sha256": "7ff13de5d7891a7dae6bd3b2a0895b0279c362e6a86204553c648313e23c7048"
+    },
+    {
+     "name": "08.opus",
+     "size": 11597,
+     "sha256": "19cac23082d435e4507ced8c1b6086fd48c7866fe2cbcfd77214d6e92fa7dc9e"
+    },
+    {
+     "name": "t01.webp",
+     "size": 7740,
+     "sha256": "8000fe7049312dc143ba91b99bff9b299597cd29642779153b13ce712faa6dd5"
+    },
+    {
+     "name": "t02.webp",
+     "size": 8584,
+     "sha256": "269660b994049b24fa821b550ccc6175f5e67a94a38820c114639f035d2eba89"
+    },
+    {
+     "name": "t03.webp",
+     "size": 7780,
+     "sha256": "ab49453ae261937bd6e8fe94dcf3de7ab7fc4e0d2701affaf16e7e462b4ac543"
+    },
+    {
+     "name": "t04.webp",
+     "size": 7570,
+     "sha256": "4659846daaab4c40827e56ffc0377b97ad19f2b1322d8ebf4c5c566896ff190b"
+    },
+    {
+     "name": "t05.webp",
+     "size": 8456,
+     "sha256": "8252f32507508f40e26538cc927503a0fb2f6207a01e8f3181716387a0f16df8"
+    },
+    {
+     "name": "t06.webp",
+     "size": 7678,
+     "sha256": "95d0506c499f315acbc45c5629426b018ee5c6156b5cd845b7f50f0267c611da"
+    },
+    {
+     "name": "t07.webp",
+     "size": 7532,
+     "sha256": "60c92fe5182b0941ba8f849118595f34fec8b49a4310de55e89d69cddfb34227"
+    },
+    {
+     "name": "t08.webp",
+     "size": 8328,
+     "sha256": "b45a2a7cba1edff3cd7e3ffbad2ce8c432ade94ca9b8b20c0e1ff038b42e3fcc"
+    }
+   ],
+   "huella": "f78785a2ff9ef3c04638d34bf8c4aa593c11840db496bbe832a90c67b91f14be"
+  },
+  {
+   "id": "clases-animadas",
+   "name": "Clases y Exámenes 📚",
+   "tray": "tray.png",
+   "animated": true,
+   "emoji": "📚",
+   "categorias": [
+    "estudio",
+    "animados"
+   ],
+   "nuevo": true,
+   "stickers": [
+    {
+     "file": "01.webp",
+     "emojis": [
+      "😭",
+      "📚"
+     ],
+     "text": "Estudiante desesperado con pila de libros llorando",
+     "sound": "01.opus",
+     "thumb": "t01.webp"
+    },
+    {
+     "file": "02.webp",
+     "emojis": [
+      "🎉",
+      "📝"
+     ],
+     "text": "Niño celebrando con su libreta de notas en alto",
+     "sound": "02.opus",
+     "thumb": "t02.webp"
+    },
+    {
+     "file": "03.webp",
+     "emojis": [
+      "😴",
+      "📖"
+     ],
+     "text": "Chica dormida sobre un libro abierto",
+     "sound": "03.opus",
+     "thumb": "t03.webp"
+    },
+    {
+     "file": "04.webp",
+     "emojis": [
+      "🤫",
+      "👨‍🏫"
+     ],
+     "text": "Profesor con lentes y regla, cara seria",
+     "sound": "04.opus",
+     "thumb": "t04.webp"
+    },
+    {
+     "file": "05.webp",
+     "emojis": [
+      "🎒",
+      "🏖️"
+     ],
+     "text": "Mochila escolar con cara feliz corriendo con piernitas",
+     "sound": "05.opus",
+     "thumb": "t05.webp"
+    },
+    {
+     "file": "06.webp",
+     "emojis": [
+      "👀",
+      "📝"
+     ],
+     "text": "Chico mirando de reojo el examen del compañero, susurrando",
+     "sound": "06.opus",
+     "thumb": "t06.webp"
+    },
+    {
+     "file": "07.webp",
+     "emojis": [
+      "✏️",
+      "😮‍💨"
+     ],
+     "text": "Lápiz cansado con cara de agotado y sudor",
+     "sound": "07.opus",
+     "thumb": "t07.webp"
+    },
+    {
+     "file": "08.webp",
+     "emojis": [
+      "🧮",
+      "😵‍💫"
+     ],
+     "text": "Calculadora echando humo con cara de confusión",
+     "sound": "08.opus",
+     "thumb": "t08.webp"
+    }
+   ],
+   "version": "1",
+   "orden": -11,
+   "files": [
+    {
+     "name": "tray.png",
+     "size": 17177,
+     "sha256": "a882369e0c63674a3864bc846771d236ee4ebde3f538a939383a786d0f2f79d2"
+    },
+    {
+     "name": "01.webp",
+     "size": 436196,
+     "sha256": "ae8c0e71b6f7d89d28dde2f67ab5859f308649d3879ba89f34bd767915475ec4"
+    },
+    {
+     "name": "02.webp",
+     "size": 443170,
+     "sha256": "4f9feccf0613a50c011c2a312b5ba8cb05036aca474a6badd4f45a8b3199af51"
+    },
+    {
+     "name": "03.webp",
+     "size": 499506,
+     "sha256": "2190ea6d9c76508451479338205e5b7910185d1a2a70dff42f3149a1987f006c"
+    },
+    {
+     "name": "04.webp",
+     "size": 470388,
+     "sha256": "9e41507fd741c0f156029de66304f0ef24e98b607c3af95a7ba958cd9e087494"
+    },
+    {
+     "name": "05.webp",
+     "size": 470070,
+     "sha256": "6faa48056405d7383d1d4db4fb6115d94a9a8012c2b964485deb3cdd6da11dc3"
+    },
+    {
+     "name": "06.webp",
+     "size": 455124,
+     "sha256": "dde8aea5ea27c4c05b8b6eebec3a80783ea2339815fe87a56f7186f6b0eaaae8"
+    },
+    {
+     "name": "07.webp",
+     "size": 474164,
+     "sha256": "2e790ce8628f11f5686a54963c4d782ba63d364690fd61ea2208e0b61b8879cb"
+    },
+    {
+     "name": "08.webp",
+     "size": 486200,
+     "sha256": "0115c51aa464478c64133fc4d5ba9ab5564c91497ca881f73d5cffb973432822"
+    },
+    {
+     "name": "01.opus",
+     "size": 9327,
+     "sha256": "6b13f6af7d9201aade5880c06a008e15141e733ff91b126a85548db0093e6063"
+    },
+    {
+     "name": "02.opus",
+     "size": 8530,
+     "sha256": "2bdff0a6152a66a6f9e58e2e8085b159ccd8b16d4eef1f5fc18c86296a6d8cf0"
+    },
+    {
+     "name": "03.opus",
+     "size": 16820,
+     "sha256": "483fd88d241cab7e7a6323eb6e5048be9233d55e8252bb97cd4e5ffd1a3c2f8b"
+    },
+    {
+     "name": "04.opus",
+     "size": 6569,
+     "sha256": "678552a06ceaef6404b451894ad32aef6027c6ee0ef89a346ace7afd5b273924"
+    },
+    {
+     "name": "05.opus",
+     "size": 14977,
+     "sha256": "19c48ed25c9667654b0837f6fd83fed1f5e6563099f6d860c6d61eff09d6f6e1"
+    },
+    {
+     "name": "06.opus",
+     "size": 7968,
+     "sha256": "59898b03a9b8186f071c8626d01f019c04d8f37aa1a673874ce7b0473cf0523a"
+    },
+    {
+     "name": "07.opus",
+     "size": 12384,
+     "sha256": "99f7a1879aa94907a53bcf50379ae6cd837ffb58f77f21a058d4aa6bb80171f8"
+    },
+    {
+     "name": "08.opus",
+     "size": 11020,
+     "sha256": "67364d1923ddb37295a1f1a66d656ce4eb106b042dc9c44e58be13ab77a12fa4"
+    },
+    {
+     "name": "t01.webp",
+     "size": 8962,
+     "sha256": "7110736da1a70615b2f06126a7840bc53df52c47d959cfc4e821c308123975d0"
+    },
+    {
+     "name": "t02.webp",
+     "size": 8254,
+     "sha256": "3a3983cc481835e750062da2143973c841659783f0080eee994e684ef121bca9"
+    },
+    {
+     "name": "t03.webp",
+     "size": 7024,
+     "sha256": "05621ec3975c2b95fad683df1a5bbd248a686950e331872267daff84d338a8a1"
+    },
+    {
+     "name": "t04.webp",
+     "size": 7238,
+     "sha256": "2053c93322b5488061b65174309d4f1231453eb88ec8939b139235e4cea25bf2"
+    },
+    {
+     "name": "t05.webp",
+     "size": 8428,
+     "sha256": "90f7ca40d0aeadb46e57195c2c7002af13ffe9a8477995b54212b8612e2ccb96"
+    },
+    {
+     "name": "t06.webp",
+     "size": 7352,
+     "sha256": "31de5fcea1d80dad0166f1fb627a8f469c451c5cada21a3d265c549b68f0f222"
+    },
+    {
+     "name": "t07.webp",
+     "size": 7120,
+     "sha256": "f20290070711c48ca48715a12e94d76cfe7d0fdb4cf3c7b0f4ca333746c645ab"
+    },
+    {
+     "name": "t08.webp",
+     "size": 8280,
+     "sha256": "e1b64f311d181f10c993245d9de5929eaac196c3403bcd8f35b1f5ddd4bc641a"
+    }
+   ],
+   "huella": "9f4369f37f2c901ec274de1100c2841e42ba3a54f0bcfa1fb647204faac3201b"
+  },
+  {
+   "id": "gamer-animado",
+   "name": "Modo Gamer 🎮",
+   "tray": "tray.png",
+   "animated": true,
+   "emoji": "🎮",
+   "categorias": [
+    "gamer",
+    "animados"
+   ],
+   "nuevo": true,
+   "stickers": [
+    {
+     "file": "01.webp",
+     "emojis": [
+      "🏆",
+      "🎮"
+     ],
+     "text": "Chico con audífonos gritando de emoción frente a la pantalla",
+     "sound": "01.opus",
+     "thumb": "t01.webp"
+    },
+    {
+     "file": "02.webp",
+     "emojis": [
+      "😭",
+      "🎮"
+     ],
+     "text": "Control de videojuego llorando",
+     "sound": "02.opus",
+     "thumb": "t02.webp"
+    },
+    {
+     "file": "03.webp",
+     "emojis": [
+      "🎧",
+      "🌙"
+     ],
+     "text": "Chica gamer concentrada con audífonos rosados",
+     "sound": "03.opus",
+     "thumb": "t03.webp"
+    },
+    {
+     "file": "04.webp",
+     "emojis": [
+      "🐢",
+      "📶"
+     ],
+     "text": "Chico congelado como estatua con pixeles a su alrededor",
+     "sound": "04.opus",
+     "thumb": "t04.webp"
+    },
+    {
+     "file": "05.webp",
+     "emojis": [
+      "🏆",
+      "🥇"
+     ],
+     "text": "Trofeo dorado con cara feliz y brazos arriba",
+     "sound": "05.opus",
+     "thumb": "t05.webp"
+    },
+    {
+     "file": "06.webp",
+     "emojis": [
+      "🐱",
+      "🕹️"
+     ],
+     "text": "Gato sentado en una silla gamer con control en las patas",
+     "sound": "06.opus",
+     "thumb": "t06.webp"
+    },
+    {
+     "file": "07.webp",
+     "emojis": [
+      "😤",
+      "🎮"
+     ],
+     "text": "Chico enojado con la cara roja tirando el control",
+     "sound": "07.opus",
+     "thumb": "t07.webp"
+    },
+    {
+     "file": "08.webp",
+     "emojis": [
+      "🪫",
+      "😰"
+     ],
+     "text": "Celular con batería al 1 por ciento sudando de miedo",
+     "sound": "08.opus",
+     "thumb": "t08.webp"
+    }
+   ],
+   "version": "1",
+   "orden": -10,
+   "files": [
+    {
+     "name": "tray.png",
+     "size": 13786,
+     "sha256": "d17c47ba647bddbfaaa58e7b383c3ed7b6a8ea4f7b7ca359fe239cf598deb17a"
+    },
+    {
+     "name": "01.webp",
+     "size": 498696,
+     "sha256": "d1da573311ca003d8107752e68c1f22ff7251937b6e1ea051a3b8614fd71a070"
+    },
+    {
+     "name": "02.webp",
+     "size": 478776,
+     "sha256": "73000a5420332d05411047ab39a28017315b3de906907f144401fa4e519cd33b"
+    },
+    {
+     "name": "03.webp",
+     "size": 479774,
+     "sha256": "f076fd0c0df369b4f546e012411044ae9d77cb014acdfab464ce426042e32b30"
+    },
+    {
+     "name": "04.webp",
+     "size": 477990,
+     "sha256": "4790fb630665c74492920401ac5945a1bd041c63ec2f670954616ce88ede1fff"
+    },
+    {
+     "name": "05.webp",
+     "size": 492694,
+     "sha256": "42123759fda6d384ee3bce95f44c718f381bc1fe9f7584be499e95b4fa001a0e"
+    },
+    {
+     "name": "06.webp",
+     "size": 490210,
+     "sha256": "9efa98634ad6a49edad12850ccde8b69ceee834ae9665a483f7446fe989ab4d0"
+    },
+    {
+     "name": "07.webp",
+     "size": 497204,
+     "sha256": "544d68b38745d6f5fe105fadddac2c6df76356e8efb68e9a6bdb0c9853266944"
+    },
+    {
+     "name": "08.webp",
+     "size": 493932,
+     "sha256": "e297969e1997d16928f69f0104d7225b89c7f24159d1db76a594da1670c0c632"
+    },
+    {
+     "name": "01.opus",
+     "size": 11143,
+     "sha256": "08a4ea78f4459fd02a946abd632f9dc848d5cf8b5105d7bdd03dc409c8c194fd"
+    },
+    {
+     "name": "02.opus",
+     "size": 12721,
+     "sha256": "bb6b9438cdaeb1921c638f173486132310da7882b16f157d0572bbb9e9080b30"
+    },
+    {
+     "name": "03.opus",
+     "size": 12624,
+     "sha256": "102bb33dc733e9140c6b0d21862026332cf27d7301d4280a3eef68bdd21b7a78"
+    },
+    {
+     "name": "04.opus",
+     "size": 8473,
+     "sha256": "fa213fc22f03029bb41f32c1db0a7d1fdda5261c25c9f21b436bffe57f663bf1"
+    },
+    {
+     "name": "05.opus",
+     "size": 11666,
+     "sha256": "bcc04f4895be9128e6f74c10e6c911d3e7f1fab613bafee4b2adebe035b6bd5a"
+    },
+    {
+     "name": "06.opus",
+     "size": 6351,
+     "sha256": "5d413d7100ce32e9033b82e694778a4fe45435e78bf2de6153d4f1a3855a13b8"
+    },
+    {
+     "name": "07.opus",
+     "size": 13242,
+     "sha256": "db8f0ccb19247d343aa4b24b9150e89c3c497d5b3a27a0b7e646f58639f31918"
+    },
+    {
+     "name": "08.opus",
+     "size": 8828,
+     "sha256": "fe5cbc6fa5aa11d8ff0abed238969a4b4926caa0fd43120db7bbcbe22d742811"
+    },
+    {
+     "name": "t01.webp",
+     "size": 7920,
+     "sha256": "7809db552253c2a5608bc459900aa28f7e4a222d4a55309621081e2c8c0b96b9"
+    },
+    {
+     "name": "t02.webp",
+     "size": 9284,
+     "sha256": "2f6e5a815cb7974169f4e746f7cd47cf474ce0f73cec4a30f944f32fc133c902"
+    },
+    {
+     "name": "t03.webp",
+     "size": 8172,
+     "sha256": "b8f3ada1eb78efb59e25cb29e5bee574a62dfa06530d9ee311db300572d5c19d"
+    },
+    {
+     "name": "t04.webp",
+     "size": 6208,
+     "sha256": "0ba115a510a69ba1e1a5f11ade96583a966700aff37f389f058216534c194e74"
+    },
+    {
+     "name": "t05.webp",
+     "size": 8526,
+     "sha256": "85c51acd0f8ebeee71ccc09c545ba4226a25b40789c83705755e83a773afdf74"
+    },
+    {
+     "name": "t06.webp",
+     "size": 8756,
+     "sha256": "1e514e3467be798d49e7de533f589a1c07c030aaa7b5391d7fb87cf5562f8dd9"
+    },
+    {
+     "name": "t07.webp",
+     "size": 8030,
+     "sha256": "4acbb039c6c0742eb490acf6e7df983a35a127a8f90f80f144332e6ee822d520"
+    },
+    {
+     "name": "t08.webp",
+     "size": 8264,
+     "sha256": "cd8d419ecdce2143dcf401a3297b8eca80c5bff626ea86c17a087dee01becc76"
+    }
+   ],
+   "huella": "230f804e7f8bceedad52a842a345777711d4de86bf9687120250c223dadb7beb"
+  },
+  {
+   "id": "clima-animado",
+   "name": "Calor, Frío y Lluvia ⛅",
+   "tray": "tray.png",
+   "animated": true,
+   "emoji": "⛅",
+   "categorias": [
+    "clima",
+    "animados"
+   ],
+   "nuevo": true,
+   "stickers": [
+    {
+     "file": "01.webp",
+     "emojis": [
+      "🥵",
+      "🍦"
+     ],
+     "text": "Helado de fresa derritiéndose con cara acalorada",
+     "sound": "01.opus",
+     "thumb": "t01.webp"
+    },
+    {
+     "file": "02.webp",
+     "emojis": [
+      "🥶",
+      "🧣"
+     ],
+     "text": "Chico tiritando envuelto en bufanda y gorro, nariz roja",
+     "sound": "02.opus",
+     "thumb": "t02.webp"
+    },
+    {
+     "file": "03.webp",
+     "emojis": [
+      "🌧️",
+      "☔"
+     ],
+     "text": "Nube gris llorando lluvia con paraguas pequeño",
+     "sound": "03.opus",
+     "thumb": "t03.webp"
+    },
+    {
+     "file": "04.webp",
+     "emojis": [
+      "🏖️",
+      "😎"
+     ],
+     "text": "Sol con lentes oscuros y flotador, cara de vacaciones",
+     "sound": "04.opus",
+     "thumb": "t04.webp"
+    },
+    {
+     "file": "05.webp",
+     "emojis": [
+      "🫠",
+      "🌬️"
+     ],
+     "text": "Chico frente a un ventilador con el pelo volando y sudando",
+     "sound": "05.opus",
+     "thumb": "t05.webp"
+    },
+    {
+     "file": "06.webp",
+     "emojis": [
+      "🌬️",
+      "☂️"
+     ],
+     "text": "Paraguas volteado por el viento con cara de sorpresa",
+     "sound": "06.opus",
+     "thumb": "t06.webp"
+    },
+    {
+     "file": "07.webp",
+     "emojis": [
+      "☕",
+      "🛋️"
+     ],
+     "text": "Chica envuelta en frazada con taza de té caliente",
+     "sound": "07.opus",
+     "thumb": "t07.webp"
+    },
+    {
+     "file": "08.webp",
+     "emojis": [
+      "⚡",
+      "😈"
+     ],
+     "text": "Rayo amarillo con cara traviesa",
+     "sound": "08.opus",
+     "thumb": "t08.webp"
+    }
+   ],
+   "version": "1",
+   "orden": -9,
+   "files": [
+    {
+     "name": "tray.png",
+     "size": 15372,
+     "sha256": "fb09a94b68e2403c1077e73b56ce68a5669be46661fec75b15a5ffd54c13e3db"
+    },
+    {
+     "name": "01.webp",
+     "size": 474276,
+     "sha256": "91d11622562153356dc4e5ca7c92b2e5506e8bebcac0454996755d5bbc389ed5"
+    },
+    {
+     "name": "02.webp",
+     "size": 481142,
+     "sha256": "e3b33f099a3bcc61fc77f7a35a135340ddd1038d5a240cbd7ac4a9c63bfd969e"
+    },
+    {
+     "name": "03.webp",
+     "size": 499182,
+     "sha256": "aa78faed2de8b0572e4529a4091f4ba026761a3b0d930a6418b1ae2121826421"
+    },
+    {
+     "name": "04.webp",
+     "size": 451472,
+     "sha256": "13407a010017ba22e20e939617c3904ba839eded2c263fa8b378cbc37d82e3df"
+    },
+    {
+     "name": "05.webp",
+     "size": 491802,
+     "sha256": "3e2c9668b39814bcfbbefc53aac68d65e361c48bef6f668346d7a994ed6bf86b"
+    },
+    {
+     "name": "06.webp",
+     "size": 455136,
+     "sha256": "6217a1842ccb386d876fd278a6c0cf965bb610a51e740147bca81da4e07085b1"
+    },
+    {
+     "name": "07.webp",
+     "size": 397646,
+     "sha256": "da1dfc1e6cb8dad3578e381643128729d86bf5cd04640752e0a0e5034b304d3b"
+    },
+    {
+     "name": "08.webp",
+     "size": 453380,
+     "sha256": "458bd3a7f84e9ce1ca9dd0a5cecc19757bf61f2231d2f90df7e18d115a5a941b"
+    },
+    {
+     "name": "01.opus",
+     "size": 10072,
+     "sha256": "8097706b47ff2e7c685eaf9514b4ee49521246caa8ed8b9a23676ab6c01d29a9"
+    },
+    {
+     "name": "02.opus",
+     "size": 17234,
+     "sha256": "9f8865fa8aca417ce32b263567075e38a28a89df5ccf8694c8ea0f28036bcfe7"
+    },
+    {
+     "name": "03.opus",
+     "size": 11901,
+     "sha256": "8b6bd9f2d8193f287612c2e5f9a392bc9c911e228a673c383cf3ce977225da23"
+    },
+    {
+     "name": "04.opus",
+     "size": 5305,
+     "sha256": "98b43bdef4ef055a1b4c2fd50d7cf157979cd0ca4eb1285401310572545c6d31"
+    },
+    {
+     "name": "05.opus",
+     "size": 12313,
+     "sha256": "04a478404a59eab7285e33b4086a32ae4015411891fe41afdf57eb115e88088c"
+    },
+    {
+     "name": "06.opus",
+     "size": 8912,
+     "sha256": "e85894ec1c4922c0a53cd153c974e583a360dedb62dbbdd7d9365c93b8777f32"
+    },
+    {
+     "name": "07.opus",
+     "size": 9798,
+     "sha256": "f0d335fb2fdaa10fddbdb6f5a73b575ee0ff05e861baf6fb108808baa5af03ce"
+    },
+    {
+     "name": "08.opus",
+     "size": 9037,
+     "sha256": "604492a3cf738f7cf266f8f07eac604aa35263f3321e8cdd40dd33dfe898becc"
+    },
+    {
+     "name": "t01.webp",
+     "size": 8398,
+     "sha256": "90f928294702716f9e67a1a40751f91b796dd345853b4ed4037ea0e701ce0259"
+    },
+    {
+     "name": "t02.webp",
+     "size": 7806,
+     "sha256": "ee700625f7a3d031986b62991f5c8348bc521200c8f6174c3f509707f73177e4"
+    },
+    {
+     "name": "t03.webp",
+     "size": 6966,
+     "sha256": "427765d2d79d9f4153a5cbfefe7435c147be000eb86571ceecbe928bc4255222"
+    },
+    {
+     "name": "t04.webp",
+     "size": 8282,
+     "sha256": "386bb4908200db4cb900f7af1bba534c8d0404ace69050962fc9e3667b1569a4"
+    },
+    {
+     "name": "t05.webp",
+     "size": 8060,
+     "sha256": "5933a2ffe29d9e4460990cace0db8928d4b6956a72b1aecee0f1c3c9cce6bbd9"
+    },
+    {
+     "name": "t06.webp",
+     "size": 7908,
+     "sha256": "81256e62eb6f5777f98ed8a815fbadb0bbf7b3f83fed3ca94d574993ee03c2ac"
+    },
+    {
+     "name": "t07.webp",
+     "size": 8150,
+     "sha256": "8a734796806d8da79f5aba01d95f536dedcec0fa638297b68a5a9c824650b090"
+    },
+    {
+     "name": "t08.webp",
+     "size": 7940,
+     "sha256": "dc233f9905228397ddc5592b0548b8b26d7f738a9af9a713a6365f0433fed90d"
+    }
+   ],
+   "huella": "353cb52b1ab56a2efe2dc34efa7b13d0da9f0d29261ce8b276e65e9cae7d5721"
+  },
+  {
+   "id": "emociones-animadas",
+   "name": "Emociones a Full 🔥",
+   "tray": "tray.png",
+   "animated": true,
+   "emoji": "🔥",
+   "categorias": [
+    "emociones",
+    "animados",
+    "reacciones"
+   ],
+   "nuevo": true,
+   "stickers": [
+    {
+     "file": "01.webp",
+     "emojis": [
+      "😡",
+      "💢"
+     ],
+     "text": "Chico muy enojado con la cara roja echando humo por las orejas",
+     "sound": "01.opus",
+     "thumb": "t01.webp"
+    },
+    {
+     "file": "02.webp",
+     "emojis": [
+      "😭",
+      "💧"
+     ],
+     "text": "Chica llorando a mares con ríos de lágrimas",
+     "sound": "02.opus",
+     "thumb": "t02.webp"
+    },
+    {
+     "file": "03.webp",
+     "emojis": [
+      "😱",
+      "👻"
+     ],
+     "text": "Chico aterrado temblando con el pelo de punta",
+     "sound": "03.opus",
+     "thumb": "t03.webp"
+    },
+    {
+     "file": "04.webp",
+     "emojis": [
+      "😄",
+      "🎉"
+     ],
+     "text": "Señora feliz saltando con los brazos abiertos",
+     "sound": "04.opus",
+     "thumb": "t04.webp"
+    },
+    {
+     "file": "05.webp",
+     "emojis": [
+      "🥱",
+      "😑"
+     ],
+     "text": "Chico aburrido con la mano en la mejilla y ojos caídos",
+     "sound": "05.opus",
+     "thumb": "t05.webp"
+    },
+    {
+     "file": "06.webp",
+     "emojis": [
+      "😳",
+      "🙈"
+     ],
+     "text": "Chica sonrojada tapándose la cara con las manos",
+     "sound": "06.opus",
+     "thumb": "t06.webp"
+    },
+    {
+     "file": "07.webp",
+     "emojis": [
+      "🤨",
+      "🧐"
+     ],
+     "text": "Señor entrecerrando los ojos con cara de sospecha",
+     "sound": "07.opus",
+     "thumb": "t07.webp"
+    },
+    {
+     "file": "08.webp",
+     "emojis": [
+      "😌",
+      "🌴"
+     ],
+     "text": "Chico relajado en una hamaca con lentes de sol",
+     "sound": "08.opus",
+     "thumb": "t08.webp"
+    }
+   ],
+   "version": "1",
+   "orden": -8,
+   "files": [
+    {
+     "name": "tray.png",
+     "size": 15116,
+     "sha256": "4aa44e4bb7a1ee56f0dce1af8c046189fe4d075061bf537e1fc6bde49ae8e7dc"
+    },
+    {
+     "name": "01.webp",
+     "size": 489024,
+     "sha256": "afc74aa2fb8bdbb3ea350be234b1076c2ce8a2c5d4dc8fb7f9951837de20e014"
+    },
+    {
+     "name": "02.webp",
+     "size": 461636,
+     "sha256": "f72e9dd9f8a375bfa3e8084a0b000159ab092ff382f4091b4f6144f049c93408"
+    },
+    {
+     "name": "03.webp",
+     "size": 458544,
+     "sha256": "aa5c00b94ee84eb48f772ba70e7c2e8f5800f715eb6a076046cc476ac9ae3f87"
+    },
+    {
+     "name": "04.webp",
+     "size": 475878,
+     "sha256": "6b6ef8bb5c9c8f48b98de42eeeaa45670a43d3475839ee093ba3be31194c6440"
+    },
+    {
+     "name": "05.webp",
+     "size": 478732,
+     "sha256": "5cfb2e0b85a3a604df64ca1450dd929df11ad7e3b8c5b457dc6b26f72cc426a5"
+    },
+    {
+     "name": "06.webp",
+     "size": 482500,
+     "sha256": "79fe66342b7503fe2b28eb12150e244fbeda7b4f162ff8b15949fd4593929a17"
+    },
+    {
+     "name": "07.webp",
+     "size": 445884,
+     "sha256": "b8d1b89a3d02a6abf716ab173cf453ba68b25b4d3eed2bd3de684c3c130671ff"
+    },
+    {
+     "name": "08.webp",
+     "size": 450710,
+     "sha256": "577a2325e59022b8acb90c76301828226f3623929b861256a581a79071216d0f"
+    },
+    {
+     "name": "01.opus",
+     "size": 8705,
+     "sha256": "a296b032a1d10d9063f473b1fce03f6235dff5660b95c1da4d84768e7d65cae0"
+    },
+    {
+     "name": "02.opus",
+     "size": 12082,
+     "sha256": "64b1cedc66ae6f08088a16cfd894c45309d0c17e2d7f7918134a1530da646001"
+    },
+    {
+     "name": "03.opus",
+     "size": 10102,
+     "sha256": "5fa4e038e75c7701325f1f2341a5b7ec60787b92ed5ba9a6c035cda158322c54"
+    },
+    {
+     "name": "04.opus",
+     "size": 9143,
+     "sha256": "5cd4da207975146165787a2805e273f508290a82810051155f34cbb598ab3a35"
+    },
+    {
+     "name": "05.opus",
+     "size": 12384,
+     "sha256": "f6d28c029da4e7d867151b4d4a0ac082989a74b5d8fa607199255b1f2b0231a3"
+    },
+    {
+     "name": "06.opus",
+     "size": 10930,
+     "sha256": "0abd452c8bfb6a0f517eb4faeee622de2a156b497e5d7ccaf7fd266ef25adf69"
+    },
+    {
+     "name": "07.opus",
+     "size": 8995,
+     "sha256": "20044d4665d0adb2941d0abb6fe83736dee889860df3fc7b8d28b7ae6781bb8f"
+    },
+    {
+     "name": "08.opus",
+     "size": 10957,
+     "sha256": "0dbb35bc04a236dc6f4984421a5f79ad96d2eff8036b07c44f281d093ed81ad4"
+    },
+    {
+     "name": "t01.webp",
+     "size": 8428,
+     "sha256": "ebafc9f1e89be590058ebea39f30f5d3686c483e606dc561e91b90794d9439b1"
+    },
+    {
+     "name": "t02.webp",
+     "size": 7538,
+     "sha256": "b7504f626fc736ac9a8291ef6a93fba0e1441982c7e2a09cb711c751cb553868"
+    },
+    {
+     "name": "t03.webp",
+     "size": 7486,
+     "sha256": "5db3f4c85f275b569358859a9441a25c347f8b958d4e20e9d0708031175fd945"
+    },
+    {
+     "name": "t04.webp",
+     "size": 7864,
+     "sha256": "fc006d1d70ed26c8f754294d54630c6a6469aed3487be198daaf98e45180fa69"
+    },
+    {
+     "name": "t05.webp",
+     "size": 7976,
+     "sha256": "cbd7eeb560251873b6bf74405488d32bafd4d164d549eceb7fbe5eca5728ca9a"
+    },
+    {
+     "name": "t06.webp",
+     "size": 8402,
+     "sha256": "3a392dae908d5727761f53096076c3436b6e93dbe7609b33f17be8fa9d237074"
+    },
+    {
+     "name": "t07.webp",
+     "size": 7714,
+     "sha256": "42f79c1d88dbed74bde5e1e8b6571d3b94ef3956a1dcbb97c7bd797f6ab9edf6"
+    },
+    {
+     "name": "t08.webp",
+     "size": 7354,
+     "sha256": "f139d069826043f7e7ef5747962d26c503c958d80a75d7ac8cc181f97afc1f62"
+    }
+   ],
+   "huella": "5713b63787a58a9789f547326636bd88e63bca183c6fb877b8261cf7913f83cd"
+  }
+ ],
+ "actualizado": "2026-12-11 16:49"
+}
